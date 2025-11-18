@@ -1,0 +1,61 @@
+{
+    "tasks": [
+        {
+            "id": 1,
+            "title": "تعلم Python المتقدم",
+            "description": "دراسة مفاهيم متقدمة في Python",
+            "status": "done",
+            "created_at": "2025-11-18 16:52:07",
+            "updated_at": "2025-11-18 17:03:49"
+        },
+        {
+            "id": 3,
+            "title": "مراجعة الكود",
+            "description": "مراجعة كود مشروع CLI",
+            "status": "in-progress",
+            "created_at": "2025-11-18 17:11:08",
+            "updated_at": "2025-11-18 17:11:08"
+        },
+        {
+            "id": 4,
+            "title": "كتابة التوثيق",
+            "description": "توثيق جميع الدوال والوظائف",
+            "status": "done",
+            "created_at": "2025-11-18 17:11:08",
+            "updated_at": "2025-11-18 17:11:08"
+        },
+        {
+            "id": 5,
+            "title": "اختبار النظام",
+            "description": "اختبار جميع الوظائف بشكل شامل",
+            "status": "todo",
+            "created_at": "2025-11-18 17:11:08",
+            "updated_at": "2025-11-18 17:11:08"
+        },
+        {
+            "id": 6,
+            "title": "كتابة التوثيق",
+            "description": "توثيق جميع الدوال",
+            "status": "todo",
+            "created_at": "2025-11-18 17:24:40",
+            "updated_at": "2025-11-18 17:24:40"
+        },
+        {
+            "id": 7,
+            "title": "Buy groceries",
+            "description": "Fruits and vegetables",
+            "status": "todo",
+            "created_at": "2025-11-18 17:30:38",
+            "updated_at": "2025-11-18 17:30:38"
+        },
+        {
+            "id": 8,
+            "title": "Complete Python project",
+            "description": "",
+            "status": "todo",
+            "created_at": "2025-11-18 17:30:44",
+            "updated_at": "2025-11-18 17:30:44"
+        }
+    ],
+    "next_id": 9
+}
