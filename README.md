@@ -20,7 +20,7 @@ A simple and efficient command-line task tracker built with Python to help you m
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/YOUR_USERNAME/task-tracker-cli.git
+git remote add origin https://github.com/ENG-M0H-S/task-tracker-cli.git
 cd task-tracker-cli
 
 Usage
